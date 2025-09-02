@@ -1,0 +1,23 @@
+{
+  "best_model": "LogisticRegression",
+  "metrics": {
+    "LogisticRegression": {
+      "precision": 0.75,
+      "recall": 0.01485148514851485,
+      "f1_score": 0.02912621359223301,
+      "roc_auc": 0.6690773562089033
+    },
+    "DecisionTree": {
+      "precision": 0.21182266009852216,
+      "recall": 0.21287128712871287,
+      "f1_score": 0.2123456790123457,
+      "roc_auc": 0.530099765701761
+    },
+    "RandomForest": {
+      "precision": 0.5,
+      "recall": 0.0049504950495049506,
+      "f1_score": 0.00980392156862745,
+      "roc_auc": 0.5953844191671075
+    }
+  }
+}
